@@ -1,7 +1,7 @@
 <div align="center">
 
-  <h1>✨ repo-readme-ai</h1>
-  <p><strong>Automate the README.md file directly reading the repo.</strong></p>
+  <h1>✨ GitDocsPro</h1>
+  <p><strong>The README your code deserves.</strong></p>
 
   <p>
     <a href="#features">Features</a> •
@@ -24,9 +24,9 @@
 
 ## 🚀 Executive Summary
 
-**repo-readme-ai** is an advanced AI-powered documentation generator. It seamlessly analyzes your public GitHub repositories—reading file structures, `package.json` dependencies, and languages—to automatically construct a world-class, professional `README.md` file. 
+**GitDocsPro** is an advanced AI-powered documentation generator. It seamlessly analyzes your public GitHub repositories—reading file structures, `package.json` dependencies, and languages—to automatically construct a world-class, professional `README.md` file. 
 
-Gone are the days of manually tweaking markdown. This tool guarantees perfectly aligned badges, visually stunning layouts, intelligent quick-start instructions, and accurate system architecture diagrams. 
+Gone are the days of manually tweaking markdown. GitDocsPro guarantees perfectly aligned badges, visually stunning layouts, intelligent quick-start instructions, and accurate system architecture diagrams. 
 
 ## ✨ Key Features
 
@@ -49,7 +49,7 @@ Gone are the days of manually tweaking markdown. This tool guarantees perfectly 
 
 ## 📦 Quick Start (Local Development)
 
-Getting repo-readme-ai running locally is incredibly simple. Out of the box, it is completely stateless. 
+Getting GitDocsPro running locally is incredibly simple. Out of the box, it is completely stateless. 
 
 ### Prerequisites
 - Node.js 18+
