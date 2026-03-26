@@ -50,3 +50,4 @@ Database (if you are using local sqlite/db files)
 /db/.db
 
 /scanfold.js
+test.js
